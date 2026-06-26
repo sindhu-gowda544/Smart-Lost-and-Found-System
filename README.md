@@ -2,7 +2,7 @@ NAME: SINDHU CN
 
 PROJECT NAME: SMART LOST AND FOUND SYSTEM
 
-DESCRIPTION ABOUT PROJECT: # Smart Lost and Found System
+DESCRIPTION ABOUT PROJECT:  Smart Lost and Found System
 
 The **Smart Lost and Found System** is a web-based application developed to simplify the process of reporting, searching, and recovering lost and found items. In schools, colleges, offices, public places, and organizations, people often lose valuable belongings such as mobile phones, wallets, ID cards, books, bags, keys, and electronic devices. Traditional methods of finding these items rely on manual registers, notice boards, or word-of-mouth communication, which are time-consuming, inefficient, and often unsuccessful. This project provides a digital platform that makes the entire process faster, more organized, and easily accessible.
 
